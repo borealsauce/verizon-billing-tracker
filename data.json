@@ -1,0 +1,997 @@
+{
+  "asOf": "2026-11-15",
+  "asOfLabel": "November 15, 2026 PT",
+  "deal": {
+    "date": "2026-11-03",
+    "monthly": 129.0,
+    "ceiling": 130.0,
+    "lockMonths": 12,
+    "loyalty": "$10/line loyalty discount",
+    "reference": "90901",
+    "callbackWindow": "7\u201310 days after Nov 3, 2026 (around Nov 10\u201313)",
+    "notes": "On the Nov 3, 2026 call, Verizon agreed to a loyalty discount bringing the bill to about $129 a month, locked for 12 months, with a possible renewal after that (not a guarantee covering the remaining ~26-month device term). Reference 90901. They said they would call back in 7\u201310 days to confirm the discounts were applied."
+  },
+  "currentAccount": {
+    "label": "Current account (ending 9209)",
+    "autopay": "Bank account ending 8324 (Wells Fargo Business Checking)",
+    "firstSeen": "2025-12"
+  },
+  "priorAccount": {
+    "label": "Prior account (ending 2935)",
+    "closed": "2023-03",
+    "firstSeen": "2016-11"
+  },
+  "summary": {
+    "totalPaidAllTime": 9868.53,
+    "totalPaidCurrentService": 1960.62,
+    "totalPaidPrior": 7041.33,
+    "oneTimeBuyout": 866.58,
+    "averageMonthlyCurrent": 178.24,
+    "averageMonthlyCurrentMonths": 11,
+    "averageMonthlyCurrentRange": "Dec 2025 \u2013 Oct 2026",
+    "latestBill": 181.13,
+    "latestBillMonth": "2026-11",
+    "latestBillDue": "2026-11-26",
+    "latestBillStatus": "unpaid",
+    "monthsOver130Current": 10,
+    "monthsOver130Prior": 31,
+    "monthsCurrent": 12,
+    "monthsPrior": 34,
+    "novVsDeal": 52.13
+  },
+  "bills": [
+    {
+      "month": "2026-11",
+      "statementDate": "2026-11-14",
+      "amountBilled": 181.13,
+      "dueDate": "2026-11-26",
+      "amountPaid": null,
+      "paymentDate": null,
+      "paymentPosted": null,
+      "method": "Auto Pay scheduled, bank account ending 8324",
+      "credits": null,
+      "notes": "Latest bill. Auto Pay is set for Nov 26 and has not posted yet. $52.13 above the $129 Nov 3 deal. The lock was supposed to start about 7\u201310 days after the Nov 3 call, so this bill may have been issued before the loyalty discount was applied \u2014 or the discount is not on the bill yet.",
+      "over130": true,
+      "vsDeal": 52.13,
+      "status": "unpaid",
+      "account": "current",
+      "sources": [
+        "Verizon bill-ready email (sales Outlook), Nov 14, 2026: $181.13 due, Auto Pay 11/26/2026"
+      ]
+    },
+    {
+      "month": "2026-10",
+      "statementDate": "2026-10-14",
+      "amountBilled": 158.81,
+      "dueDate": "2026-10-26",
+      "amountPaid": 158.81,
+      "paymentDate": "2026-10-26",
+      "paymentPosted": "2026-10-27",
+      "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
+      "credits": null,
+      "notes": "Auto Pay. $28.81 over $130.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "current",
+      "sources": [
+        "Verizon bill-ready email (sales Outlook), Oct 14, 2026: $158.81, Auto Pay 10/26/2026",
+        "Verizon payment email, Oct 27, 2026: $158.81, bank account ending 8324, payment date 10/26/2026",
+        "Finance: WF checking 8324, posted Oct 27, 2026, $158.81"
+      ]
+    },
+    {
+      "month": "2026-09",
+      "statementDate": "2026-09-13",
+      "amountBilled": 188.68,
+      "dueDate": "2026-09-26",
+      "amountPaid": 188.68,
+      "paymentDate": "2026-09-27",
+      "paymentPosted": "2026-09-28",
+      "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
+      "credits": null,
+      "notes": "Auto Pay monthly bill. Separate $866.58 device buyout on Sep 28\u201329 is listed under one-time charges, not in this row. $58.68 over $130.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "current",
+      "sources": [
+        "Verizon bill-ready email (sales Outlook), Sep 13, 2026: $188.68, Auto Pay 9/26/2026",
+        "Verizon payment email, Sep 28, 2026: $188.68, bank account ending 8324, payment date 9/27/2026",
+        "Finance: WF checking 8324, posted Sep 28, 2026, $188.68"
+      ]
+    },
+    {
+      "month": "2026-08",
+      "statementDate": "2026-08-14",
+      "amountBilled": 188.08,
+      "dueDate": "2026-08-26",
+      "amountPaid": 188.08,
+      "paymentDate": "2026-08-27",
+      "paymentPosted": null,
+      "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
+      "credits": null,
+      "notes": "Auto Pay. No Verizon payment-confirmation email found; payment is from Finance. $58.08 over $130.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "current",
+      "sources": [
+        "Verizon bill-ready email (sales Outlook), Aug 14, 2026: $188.08, Auto Pay 8/26/2026",
+        "Finance: WF checking 8324, posted Aug 27, 2026, $188.08"
+      ]
+    },
+    {
+      "month": "2026-07",
+      "statementDate": "2026-07-14",
+      "amountBilled": 98.27,
+      "dueDate": "2026-07-26",
+      "amountPaid": 98.27,
+      "paymentDate": "2026-07-26",
+      "paymentPosted": "2026-07-27",
+      "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
+      "credits": null,
+      "notes": "Auto Pay. Under the $130 ceiling.",
+      "over130": false,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "current",
+      "sources": [
+        "Verizon bill-ready email (sales Outlook), Jul 14, 2026: $98.27, Auto Pay 7/26/2026",
+        "Verizon payment email, Jul 27, 2026: $98.27, bank account ending 8324, payment date 7/26/2026",
+        "Finance: WF checking 8324, posted Jul 27, 2026, $98.27"
+      ]
+    },
+    {
+      "month": "2026-06",
+      "statementDate": "2026-06-15",
+      "amountBilled": null,
+      "dueDate": null,
+      "amountPaid": 0.0,
+      "paymentDate": null,
+      "paymentPosted": null,
+      "method": null,
+      "credits": 89.81,
+      "notes": "No payment due. Verizon said a credit on the account covered this month\u2019s bill, with an $89.81 credit balance left. Original charges before the credit were not in the email. No Finance payment this month.",
+      "over130": false,
+      "vsDeal": null,
+      "status": "credit",
+      "account": "current",
+      "sources": [
+        "Verizon bill-ready email (sales Outlook), Jun 15, 2026: no payment needed; credit balance $89.81"
+      ]
+    },
+    {
+      "month": "2026-05",
+      "statementDate": null,
+      "amountBilled": null,
+      "dueDate": null,
+      "amountPaid": 216.64,
+      "paymentDate": "2026-05-26",
+      "paymentPosted": "2026-05-27",
+      "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
+      "credits": null,
+      "notes": "No bill-ready email found (paper-free billing was toggled on and off in Feb\u2013May). Billed amount unknown; Auto Pay payment used for the over-$130 flag. $86.64 over $130.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "current",
+      "sources": [
+        "Verizon payment email, May 27, 2026: $216.64, bank account ending 8324, payment date 5/26/2026",
+        "Finance: WF checking 8324, posted May 27, 2026, $216.64"
+      ]
+    },
+    {
+      "month": "2026-04",
+      "statementDate": null,
+      "amountBilled": null,
+      "dueDate": null,
+      "amountPaid": 187.84,
+      "paymentDate": "2026-04-27",
+      "paymentPosted": null,
+      "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
+      "credits": null,
+      "notes": "No bill-ready or payment-confirmation email found. Amount and date are from Finance only. $57.84 over $130.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "current",
+      "sources": [
+        "Finance: WF checking 8324, posted Apr 27, 2026, $187.84"
+      ]
+    },
+    {
+      "month": "2026-03",
+      "statementDate": null,
+      "amountBilled": null,
+      "dueDate": null,
+      "amountPaid": 187.92,
+      "paymentDate": "2026-03-27",
+      "paymentPosted": null,
+      "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
+      "credits": null,
+      "notes": "No bill-ready or payment-confirmation email found. Amount and date are from Finance only. $57.92 over $130.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "current",
+      "sources": [
+        "Finance: WF checking 8324, posted Mar 27, 2026, $187.92"
+      ]
+    },
+    {
+      "month": "2026-02",
+      "statementDate": null,
+      "amountBilled": null,
+      "dueDate": null,
+      "amountPaid": 144.71,
+      "paymentDate": "2026-02-27",
+      "paymentPosted": null,
+      "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
+      "credits": null,
+      "notes": "No bill-ready or payment-confirmation email found. Amount and date are from Finance only. $14.71 over $130.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "current",
+      "sources": [
+        "Finance: WF checking 8324, posted Feb 27, 2026, $144.71"
+      ]
+    },
+    {
+      "month": "2026-01",
+      "statementDate": null,
+      "amountBilled": null,
+      "dueDate": null,
+      "amountPaid": 256.27,
+      "paymentDate": "2026-01-27",
+      "paymentPosted": null,
+      "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
+      "credits": null,
+      "notes": "No bill-ready or payment-confirmation email found. Amount and date are from Finance only. $126.27 over $130. Account-change emails went out in mid-December 2025 and Jan 9, 2026 after a store visit.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "current",
+      "sources": [
+        "Finance: WF checking 8324, posted Jan 27, 2026, $256.27"
+      ]
+    },
+    {
+      "month": "2025-12",
+      "statementDate": null,
+      "amountBilled": null,
+      "dueDate": null,
+      "amountPaid": 333.4,
+      "paymentDate": "2025-12-29",
+      "paymentPosted": null,
+      "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
+      "credits": null,
+      "notes": "First payment in linked Finance history for this account. No bill-ready email found. $203.40 over $130. A device promotional credit was applied Dec 13, 2025 (line ending 3151); Verizon said it would show in 1\u20132 billing cycles.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "current",
+      "sources": [
+        "Finance: WF checking 8324, posted Dec 29, 2025, $333.40",
+        "Verizon email, Dec 13, 2025: device promotional credit applied, appears in 1\u20132 billing cycles"
+      ]
+    }
+  ],
+  "historical": [
+    {
+      "month": "2023-03",
+      "statementDate": "2023-03-07",
+      "amountBilled": 0.0,
+      "dueDate": null,
+      "amountPaid": 0.0,
+      "paymentDate": null,
+      "paymentPosted": null,
+      "method": null,
+      "credits": 0.0,
+      "notes": "All lines on this account were disconnected. Credit balance $0.00. Outstanding balances and future bills were to be mailed. This is the last bill email for the prior account.",
+      "over130": false,
+      "vsDeal": null,
+      "status": "credit",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Mar 7, 2023: lines disconnected; credit balance $0.00"
+      ]
+    },
+    {
+      "month": "2023-02",
+      "statementDate": "2023-02-07",
+      "amountBilled": 0.0,
+      "dueDate": null,
+      "amountPaid": 0.0,
+      "paymentDate": null,
+      "paymentPosted": null,
+      "method": null,
+      "credits": 3.87,
+      "notes": "All lines on this account were disconnected (3G line disconnected Feb 4, 2023). Credit balance $3.87. No payment due.",
+      "over130": false,
+      "vsDeal": null,
+      "status": "credit",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Feb 7, 2023: lines disconnected; credit balance $3.87",
+        "Verizon email, Feb 4, 2023: 3G line disconnected"
+      ]
+    },
+    {
+      "month": "2019-08",
+      "statementDate": "2019-08-07",
+      "amountBilled": 350.3,
+      "dueDate": "2019-08-24",
+      "amountPaid": null,
+      "paymentDate": null,
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay was scheduled for Aug 24, 2019. No payment-confirmation email found. On Oct 13, 2019 the account was set to keep paper bills, which is why later months are missing from email.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "unknown",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Aug 7, 2019: $350.30 due, Auto Pay 08/24/19"
+      ]
+    },
+    {
+      "month": "2019-07",
+      "statementDate": "2019-07-07",
+      "amountBilled": 235.45,
+      "dueDate": "2019-07-24",
+      "amountPaid": 235.45,
+      "paymentDate": "2019-07-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay. Payment amount was in the email snippet.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Jul 7, 2019: $235.45, Auto Pay 07/24/19",
+        "Verizon payment email (Gmail), Jul 25, 2019: $235.45"
+      ]
+    },
+    {
+      "month": "2019-06",
+      "statementDate": "2019-06-07",
+      "amountBilled": 235.14,
+      "dueDate": "2019-06-24",
+      "amountPaid": 235.14,
+      "paymentDate": "2019-06-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay. Payment amount was in the email snippet.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Jun 7, 2019: $235.14, Auto Pay 06/24/19",
+        "Verizon payment email (Gmail), Jun 25, 2019: $235.14"
+      ]
+    },
+    {
+      "month": "2019-05",
+      "statementDate": "2019-05-07",
+      "amountBilled": 242.23,
+      "dueDate": "2019-05-24",
+      "amountPaid": 242.23,
+      "paymentDate": "2019-05-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), May 7, 2019: $242.23, Auto Pay 05/24/19",
+        "Verizon payment email (Gmail), May 25, 2019 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2019-04",
+      "statementDate": "2019-04-07",
+      "amountBilled": 235.14,
+      "dueDate": "2019-04-24",
+      "amountPaid": 235.14,
+      "paymentDate": "2019-04-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Apr 7, 2019: $235.14, Auto Pay 04/24/19",
+        "Verizon payment email (Gmail), Apr 25, 2019 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2019-03",
+      "statementDate": "2019-03-07",
+      "amountBilled": 235.21,
+      "dueDate": "2019-03-24",
+      "amountPaid": 235.21,
+      "paymentDate": "2019-03-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Mar 7, 2019: $235.21, Auto Pay 03/24/19",
+        "Verizon payment email (Gmail), Mar 25, 2019 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2019-02",
+      "statementDate": "2019-02-07",
+      "amountBilled": 235.17,
+      "dueDate": "2019-02-24",
+      "amountPaid": 235.17,
+      "paymentDate": "2019-02-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Feb 7, 2019: $235.17, Auto Pay 02/24/19",
+        "Verizon payment email (Gmail), Feb 25, 2019 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2019-01",
+      "statementDate": "2019-01-07",
+      "amountBilled": 432.56,
+      "dueDate": "2019-01-24",
+      "amountPaid": 432.56,
+      "paymentDate": "2019-01-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Bill email noted that the due date had changed. Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Jan 7, 2019: $432.56, Auto Pay 01/24/19; due date changed",
+        "Verizon payment email (Gmail), Jan 25, 2019 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2018-12",
+      "statementDate": "2018-12-07",
+      "amountBilled": 247.11,
+      "dueDate": "2018-12-24",
+      "amountPaid": 247.11,
+      "paymentDate": "2018-12-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Dec 7, 2018: $247.11, Auto Pay 12/24/18",
+        "Verizon payment email (Gmail), Dec 25, 2018 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2018-11",
+      "statementDate": "2018-11-07",
+      "amountBilled": 235.15,
+      "dueDate": "2018-11-24",
+      "amountPaid": 235.15,
+      "paymentDate": "2018-11-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Nov 7, 2018: $235.15, Auto Pay 11/24/18",
+        "Verizon payment email (Gmail), Nov 25, 2018 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2018-10",
+      "statementDate": "2018-10-07",
+      "amountBilled": 235.15,
+      "dueDate": "2018-10-24",
+      "amountPaid": 235.15,
+      "paymentDate": "2018-10-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Oct 7, 2018: $235.15, Auto Pay 10/24/18",
+        "Verizon payment email (Gmail), Oct 25, 2018 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2018-09",
+      "statementDate": "2018-09-07",
+      "amountBilled": 235.02,
+      "dueDate": "2018-09-24",
+      "amountPaid": 235.02,
+      "paymentDate": "2018-09-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Sep 7, 2018: $235.02, Auto Pay 09/24/18",
+        "Verizon payment email (Gmail), Sep 25, 2018 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2018-08",
+      "statementDate": "2018-08-07",
+      "amountBilled": 276.43,
+      "dueDate": "2018-08-24",
+      "amountPaid": 276.43,
+      "paymentDate": "2018-08-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Aug 7, 2018: $276.43, Auto Pay 08/24/18",
+        "Verizon payment email (Gmail), Aug 25, 2018 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2018-07",
+      "statementDate": "2018-07-07",
+      "amountBilled": 379.38,
+      "dueDate": "2018-07-24",
+      "amountPaid": 379.38,
+      "paymentDate": "2018-07-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Jul 7, 2018: $379.38, Auto Pay 07/24/18",
+        "Verizon payment email (Gmail), Jul 25, 2018 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2018-06",
+      "statementDate": "2018-06-07",
+      "amountBilled": 237.81,
+      "dueDate": "2018-06-24",
+      "amountPaid": 237.81,
+      "paymentDate": "2018-06-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Jun 7, 2018: $237.81, Auto Pay 06/24/18",
+        "Verizon payment email (Gmail), Jun 25, 2018 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2018-05",
+      "statementDate": "2018-05-07",
+      "amountBilled": 228.39,
+      "dueDate": "2018-05-24",
+      "amountPaid": 228.39,
+      "paymentDate": "2018-05-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), May 7, 2018: $228.39, Auto Pay 05/24/18",
+        "Verizon payment email (Gmail), May 25, 2018 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2018-04",
+      "statementDate": "2018-04-07",
+      "amountBilled": 228.39,
+      "dueDate": "2018-04-24",
+      "amountPaid": 228.39,
+      "paymentDate": "2018-04-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Payment confirmation email received; amount taken from the bill email because the payment-email snippet did not include the dollar figure.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Apr 7, 2018: $228.39, Auto Pay 04/24/18",
+        "Verizon payment email (Gmail), Apr 25, 2018 (amount not in snippet)"
+      ]
+    },
+    {
+      "month": "2018-03",
+      "statementDate": "2018-03-07",
+      "amountBilled": 228.43,
+      "dueDate": "2018-03-24",
+      "amountPaid": 228.43,
+      "paymentDate": "2018-03-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay. Payment amount was in the email snippet.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Mar 7, 2018: $228.43, Auto Pay 03/24/18",
+        "Verizon payment email (Gmail), Mar 25, 2018: $228.43"
+      ]
+    },
+    {
+      "month": "2018-02",
+      "statementDate": "2018-02-07",
+      "amountBilled": 228.37,
+      "dueDate": "2018-02-24",
+      "amountPaid": 228.37,
+      "paymentDate": "2018-02-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay. Payment amount was in the email snippet.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Feb 7, 2018: $228.37, Auto Pay 02/24/18",
+        "Verizon payment email (Gmail), Feb 25, 2018: $228.37"
+      ]
+    },
+    {
+      "month": "2018-01",
+      "statementDate": "2018-01-07",
+      "amountBilled": 288.49,
+      "dueDate": "2018-01-24",
+      "amountPaid": 288.49,
+      "paymentDate": "2018-01-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay. Payment amount was in the email snippet.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Jan 7, 2018: $288.49, Auto Pay 01/24/18",
+        "Verizon payment email (Gmail), Jan 25, 2018: $288.49"
+      ]
+    },
+    {
+      "month": "2017-12",
+      "statementDate": "2017-12-07",
+      "amountBilled": 159.77,
+      "dueDate": "2017-12-24",
+      "amountPaid": 159.77,
+      "paymentDate": "2017-12-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay. Payment amount was in the email snippet.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Dec 7, 2017: $159.77, Auto Pay 12/24/17",
+        "Verizon payment email (Gmail), Dec 25, 2017: $159.77"
+      ]
+    },
+    {
+      "month": "2017-11",
+      "statementDate": "2017-11-07",
+      "amountBilled": 367.8,
+      "dueDate": "2017-11-24",
+      "amountPaid": 367.8,
+      "paymentDate": "2017-11-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay. Payment amount was in the email snippet.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Nov 7, 2017: $367.80, Auto Pay 11/24/17",
+        "Verizon payment email (Gmail), Nov 25, 2017: $367.80"
+      ]
+    },
+    {
+      "month": "2017-10",
+      "statementDate": "2017-10-07",
+      "amountBilled": 156.47,
+      "dueDate": "2017-10-24",
+      "amountPaid": 156.47,
+      "paymentDate": "2017-10-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay. Payment amount was in the email snippet.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Oct 7, 2017: $156.47, Auto Pay 10/24/17",
+        "Verizon payment email (Gmail), Oct 25, 2017: $156.47"
+      ]
+    },
+    {
+      "month": "2017-09",
+      "statementDate": "2017-09-07",
+      "amountBilled": 215.31,
+      "dueDate": "2017-09-24",
+      "amountPaid": 215.31,
+      "paymentDate": "2017-09-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay. Payment amount was in the email snippet.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Sep 7, 2017: $215.31, Auto Pay 09/24/17",
+        "Verizon payment email (Gmail), Sep 25, 2017: $215.31"
+      ]
+    },
+    {
+      "month": "2017-08",
+      "statementDate": "2017-08-07",
+      "amountBilled": 154.42,
+      "dueDate": "2017-08-24",
+      "amountPaid": 154.42,
+      "paymentDate": "2017-08-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay. Payment amount was in the email snippet.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Aug 7, 2017: $154.42, Auto Pay 08/24/17",
+        "Verizon payment email (Gmail), Aug 25, 2017: $154.42"
+      ]
+    },
+    {
+      "month": "2017-07",
+      "statementDate": "2017-07-07",
+      "amountBilled": 247.25,
+      "dueDate": "2017-07-24",
+      "amountPaid": 247.25,
+      "paymentDate": "2017-07-21",
+      "paymentPosted": null,
+      "method": "American Express (last 4 not in the email)",
+      "credits": null,
+      "notes": "Paid a few days before the Auto Pay date. Payment method in the email started with \u201cAmerican\u201d (American Express).",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Jul 7, 2017: $247.25, Auto Pay 07/24/17",
+        "Verizon payment email (Gmail), Jul 21, 2017: $247.25, American Express"
+      ]
+    },
+    {
+      "month": "2017-06",
+      "statementDate": "2017-06-07",
+      "amountBilled": 193.74,
+      "dueDate": "2017-06-24",
+      "amountPaid": 193.74,
+      "paymentDate": "2017-06-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay. Payment amount was in the email snippet.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Jun 7, 2017: $193.74, Auto Pay 06/24/17",
+        "Verizon payment email (Gmail), Jun 25, 2017: $193.74"
+      ]
+    },
+    {
+      "month": "2017-05",
+      "statementDate": null,
+      "amountBilled": null,
+      "dueDate": null,
+      "amountPaid": 120.17,
+      "paymentDate": "2017-05-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "No bill-ready email found. Auto Pay payment only. A May 21, 2017 email said a plan change was complete and the next bill might look different.",
+      "over130": false,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon payment email (Gmail), May 25, 2017: $120.17 Auto Pay",
+        "Verizon plan-update email (Gmail), May 21, 2017"
+      ]
+    },
+    {
+      "month": "2017-02",
+      "statementDate": "2017-02-07",
+      "amountBilled": 131.28,
+      "dueDate": "2017-02-24",
+      "amountPaid": 131.28,
+      "paymentDate": "2017-02-25",
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Auto Pay. Payment amount was in the email snippet.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Feb 7, 2017: $131.28, Auto Pay 02/24/17",
+        "Verizon payment email (Gmail), Feb 25, 2017: $131.28"
+      ]
+    },
+    {
+      "month": "2017-01",
+      "statementDate": "2017-01-07",
+      "amountBilled": 245.34,
+      "dueDate": "2017-01-24",
+      "amountPaid": 245.34,
+      "paymentDate": "2017-01-10",
+      "paymentPosted": null,
+      "method": "American Express (Jan 10) + Auto Pay (Jan 25)",
+      "credits": null,
+      "notes": "Paid in two parts: $125.28 on Jan 10 (American Express) and $120.06 Auto Pay on Jan 25. Together that equals the $245.34 bill. A past-due email also went out on Jan 7, the same day as the bill.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Jan 7, 2017: $245.34, Auto Pay 01/24/17",
+        "Verizon past-due email (Gmail), Jan 7, 2017",
+        "Verizon payment email (Gmail), Jan 10, 2017: $125.28, American Express",
+        "Verizon payment email (Gmail), Jan 26, 2017: $120.06 Auto Pay on 01/25/2017"
+      ]
+    },
+    {
+      "month": "2016-12",
+      "statementDate": "2016-12-07",
+      "amountBilled": 276.04,
+      "dueDate": "2016-12-30",
+      "amountPaid": null,
+      "paymentDate": null,
+      "paymentPosted": null,
+      "method": null,
+      "credits": null,
+      "notes": "Due by Dec 30, 2016, before Auto Pay started. Auto Pay was enrolled Dec 6 with the first auto payment set for Jan 24, 2017. No payment email was found for this $276.04 bill.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "unknown",
+      "account": "prior",
+      "sources": [
+        "Verizon bill-ready email (Gmail), Dec 7, 2016: $276.04 due 12/30/16",
+        "Verizon email, Dec 6, 2016: enrolled in Auto Pay; first auto payment 01/24/2017"
+      ]
+    },
+    {
+      "month": "2016-11",
+      "statementDate": null,
+      "amountBilled": 150.76,
+      "dueDate": "2016-11-29",
+      "amountPaid": 150.76,
+      "paymentDate": "2016-12-06",
+      "paymentPosted": null,
+      "method": "American Express (last 4 not in the email)",
+      "credits": null,
+      "notes": "Oldest month in email. A Nov 27 reminder said the balance was $150.76 due Nov 29. Paid Dec 6 by American Express. Gmail was added to this Verizon account on Nov 11, 2016, so earlier months are not in email.",
+      "over130": true,
+      "vsDeal": null,
+      "status": "paid",
+      "account": "prior",
+      "sources": [
+        "Verizon payment-due email (Gmail), Nov 27, 2016: $150.76 due 11/29/2016",
+        "Verizon payment email (Gmail), Dec 6, 2016: $150.76, American Express"
+      ]
+    }
+  ],
+  "oneTime": [
+    {
+      "date": "2026-09-28",
+      "posted": "2026-09-29",
+      "amount": 866.58,
+      "method": "Visa ending 8423 (posted to Citi 0452)",
+      "note": "Device payment buyout at a Verizon store (South San Francisco). Verizon then removed the device promotional credit on the line ending 3780. This is not part of the monthly service bill.",
+      "sources": [
+        "Verizon payment email (sales Outlook), Sep 28, 2026: $866.58, Visa ending 8423",
+        "Finance: Citi 0452, Sep 29, 2026, $866.58, LINK* VZWRLSS*MY VZ VW SOUTH SAN FRA",
+        "Verizon email, Sep 28, 2026: device promotional credit removed because a device payment buyout was completed for the line ending 3780"
+      ]
+    }
+  ],
+  "gaps": [
+    "No Verizon bills or payments were found before November 2016. Gmail was added to the prior account on Nov 11, 2016.",
+    "December 2016: $276.04 was billed and due Dec 30, but no matching payment email was found. Auto Pay started with the January 2017 bill.",
+    "March and April 2017: no bill or payment emails were found.",
+    "September 2019 through January 2023: almost no bill emails. On Oct 13, 2019 the prior account was set to keep paper bills, so those months are not in Gmail. (A few 2022 emails about an expired card are not bills.)",
+    "April 2023 through November 2025: no bills or payments in Gmail, Outlook, or linked Finance accounts. The prior account\u2019s lines were disconnected in February 2023; the current account\u2019s first Finance payment is Dec 29, 2025.",
+    "December 2025 through May 2026: monthly Auto Pay payments are in Finance (and a May payment email), but bill-ready emails are missing. Paper-free billing was turned on and off several times in February\u2013May 2026, so some of those bills were probably mailed.",
+    "August 2026: the bill email and Finance payment are both on file, but no Verizon payment-confirmation email was found.",
+    "Personal Outlook and the sales Outlook archive had no extra bill history beyond what is already used. No Verizon charges showed up on other linked bank or card accounts besides WF 8324 and the Sep 29 Citi 0452 buyout."
+  ],
+  "notes": [
+    "Nov 3, 2026 deal: about $129/mo with a 12-month price lock, $10/line loyalty discount, reference 90901. Verizon was to call back in 7\u201310 days to confirm the discounts. The Nov 14 bill is $181.13, which is $52.13 above that $129 figure. Auto Pay for that bill is scheduled for Nov 26, 2026 and has not posted yet.",
+    "The $130 ceiling is flagged on any month whose billed amount (or, if the bill is missing, the Auto Pay payment) is above $130. The vs-$129 column applies only from November 2026 on.",
+    "June 2026 was covered by a credit; Verizon showed an $89.81 credit balance and no payment due. July then billed $98.27.",
+    "December 13, 2025: a device promotional credit was applied for the line ending 3151 and was supposed to appear in 1\u20132 billing cycles. On Sep 28, 2026 that kind of credit was removed on the line ending 3780 after a $866.58 device-payment buyout (Visa ending 8423; the same amount posted to Citi 0452 the next day).",
+    "All-time total paid includes: current-account Auto Pay from Dec 2025\u2013Oct 2026 ($1,960.62), the $866.58 buyout, and prior-account payments found in Gmail. It does not include the unpaid November 2026 bill or months with no payment record.",
+    "Average monthly is the current account only, December 2025 through October 2026, including June at $0. The $866.58 buyout is left out of that average.",
+    "No full account numbers, PINs, or passwords are shown. Payment accounts are last 4 only.",
+    "Nothing was sent to Verizon and no billing emails were changed while building this tracker."
+  ]
+}

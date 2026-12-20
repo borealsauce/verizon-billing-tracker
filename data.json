@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-11-15",
-  "asOfLabel": "November 15, 2026 PT",
+  "asOf": "2026-12-20",
+  "asOfLabel": "December 20, 2026 PT",
   "deal": {
     "date": "2026-11-03",
     "monthly": 129.0,
@@ -8,8 +8,8 @@
     "lockMonths": 12,
     "loyalty": "$10/line loyalty discount",
     "reference": "90901",
-    "callbackWindow": "7\u201310 days after Nov 3, 2026 (around Nov 10\u201313)",
-    "notes": "On the Nov 3, 2026 call, Verizon agreed to a loyalty discount bringing the bill to about $129 a month, locked for 12 months, with a possible renewal after that (not a guarantee covering the remaining ~26-month device term). Reference 90901. They said they would call back in 7\u201310 days to confirm the discounts were applied."
+    "callbackWindow": "7–10 days after Nov 3, 2026 (around Nov 10–13)",
+    "notes": "On the Nov 3, 2026 call, Verizon agreed to a loyalty discount bringing the bill to about $129 a month, locked for 12 months, with a possible renewal after that (not a guarantee covering the remaining ~26-month device term). Reference 90901. They said they would call back in 7–10 days to confirm the discounts were applied."
   },
   "currentAccount": {
     "label": "Current account (ending 9209)",
@@ -22,41 +22,67 @@
     "firstSeen": "2016-11"
   },
   "summary": {
-    "totalPaidAllTime": 9868.53,
-    "totalPaidCurrentService": 1960.62,
+    "totalPaidAllTime": 12433.31,
+    "totalPaidCurrentService": 2141.75,
     "totalPaidPrior": 7041.33,
     "oneTimeBuyout": 866.58,
-    "averageMonthlyCurrent": 178.24,
-    "averageMonthlyCurrentMonths": 11,
-    "averageMonthlyCurrentRange": "Dec 2025 \u2013 Oct 2026",
-    "latestBill": 181.13,
-    "latestBillMonth": "2026-11",
-    "latestBillDue": "2026-11-26",
-    "latestBillStatus": "unpaid",
-    "monthsOver130Current": 10,
+    "averageMonthlyCurrent": 178.48,
+    "averageMonthlyCurrentMonths": 12,
+    "averageMonthlyCurrentRange": "Dec 2025 – Nov 2026",
+    "latestBill": 2383.65,
+    "latestBillMonth": "2026-12",
+    "latestBillDue": "2027-01-02",
+    "latestBillStatus": "paid",
+    "monthsOver130Current": 11,
     "monthsOver130Prior": 31,
-    "monthsCurrent": 12,
+    "monthsCurrent": 13,
     "monthsPrior": 34,
-    "novVsDeal": 52.13
+    "novVsDeal": 52.13,
+    "finalBillPaid": 2383.65,
+    "latestVsDeal": 2254.65
   },
   "bills": [
+    {
+      "month": "2026-12",
+      "statementDate": "2026-12-13",
+      "amountBilled": 2383.65,
+      "dueDate": "2027-01-02",
+      "amountPaid": 2383.65,
+      "paymentDate": "2026-12-13",
+      "paymentPosted": "2026-12-13",
+      "method": "Mastercard ending 0452 (Citi AAdvantage Executive)",
+      "credits": null,
+      "notes": "Final bill after the lines were disconnected; Verizon said future bills will be mailed. Paid in full online on Dec 13, 2026, and Verizon confirmed the account is up to date. $2,253.65 over $130 and $2,254.65 above the $129 Nov 3 deal. Left out of the monthly average because it is the closing balance after disconnection, not a regular monthly service bill.",
+      "over130": true,
+      "vsDeal": 2254.65,
+      "status": "paid",
+      "account": "current",
+      "sources": [
+        "Verizon bill-ready email (sales Outlook), Dec 13, 2026: total amount due $2,383.65, due by 1/2/2027",
+        "Verizon bill-ready email (sales Outlook), Dec 13, 2026: current balance $2,383.65, due by 1/2/2027; lines disconnected",
+        "Verizon payment email (sales Outlook), Dec 13, 2026: payment amount $2,383.65, Mastercard ending 0452",
+        "Finance: Citi 0452, Dec 13, 2026, $2,383.65, VERIZON MY VZ W"
+      ]
+    },
     {
       "month": "2026-11",
       "statementDate": "2026-11-14",
       "amountBilled": 181.13,
       "dueDate": "2026-11-26",
-      "amountPaid": null,
-      "paymentDate": null,
-      "paymentPosted": null,
-      "method": "Auto Pay scheduled, bank account ending 8324",
+      "amountPaid": 181.13,
+      "paymentDate": "2026-11-30",
+      "paymentPosted": "2026-11-30",
+      "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
       "credits": null,
-      "notes": "Latest bill. Auto Pay is set for Nov 26 and has not posted yet. $52.13 above the $129 Nov 3 deal. The lock was supposed to start about 7\u201310 days after the Nov 3 call, so this bill may have been issued before the loyalty discount was applied \u2014 or the discount is not on the bill yet.",
+      "notes": "Paid Nov 30, 2026 from bank account ending 8324 (Auto Pay had been removed on Nov 28). No Verizon payment-confirmation email was found; the payment is from Finance and a Rocket Money charge alert. $52.13 above the $129 Nov 3 deal.",
       "over130": true,
       "vsDeal": 52.13,
-      "status": "unpaid",
+      "status": "paid",
       "account": "current",
       "sources": [
-        "Verizon bill-ready email (sales Outlook), Nov 14, 2026: $181.13 due, Auto Pay 11/26/2026"
+        "Verizon bill-ready email (sales Outlook), Nov 14, 2026: $181.13 due, Auto Pay 11/26/2026",
+        "Finance: WF checking 8324, posted Nov 30, 2026, $181.13",
+        "Rocket Money bill alert (sales Outlook), Nov 30, 2026: charged $181.13 by Verizon Wireless"
       ]
     },
     {
@@ -90,7 +116,7 @@
       "paymentPosted": "2026-09-28",
       "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
       "credits": null,
-      "notes": "Auto Pay monthly bill. Separate $866.58 device buyout on Sep 28\u201329 is listed under one-time charges, not in this row. $58.68 over $130.",
+      "notes": "Auto Pay monthly bill. Separate $866.58 device buyout on Sep 28–29 is listed under one-time charges, not in this row. $58.68 over $130.",
       "over130": true,
       "vsDeal": null,
       "status": "paid",
@@ -152,7 +178,7 @@
       "paymentPosted": null,
       "method": null,
       "credits": 89.81,
-      "notes": "No payment due. Verizon said a credit on the account covered this month\u2019s bill, with an $89.81 credit balance left. Original charges before the credit were not in the email. No Finance payment this month.",
+      "notes": "No payment due. Verizon said a credit on the account covered this month’s bill, with an $89.81 credit balance left. Original charges before the credit were not in the email. No Finance payment this month.",
       "over130": false,
       "vsDeal": null,
       "status": "credit",
@@ -171,7 +197,7 @@
       "paymentPosted": "2026-05-27",
       "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
       "credits": null,
-      "notes": "No bill-ready email found (paper-free billing was toggled on and off in Feb\u2013May). Billed amount unknown; Auto Pay payment used for the over-$130 flag. $86.64 over $130.",
+      "notes": "No bill-ready email found (paper-free billing was toggled on and off in Feb–May). Billed amount unknown; Auto Pay payment used for the over-$130 flag. $86.64 over $130.",
       "over130": true,
       "vsDeal": null,
       "status": "paid",
@@ -267,14 +293,14 @@
       "paymentPosted": null,
       "method": "Bank account ending 8324 (Wells Fargo Business Checking)",
       "credits": null,
-      "notes": "First payment in linked Finance history for this account. No bill-ready email found. $203.40 over $130. A device promotional credit was applied Dec 13, 2025 (line ending 3151); Verizon said it would show in 1\u20132 billing cycles.",
+      "notes": "First payment in linked Finance history for this account. No bill-ready email found. $203.40 over $130. A device promotional credit was applied Dec 13, 2025 (line ending 3151); Verizon said it would show in 1–2 billing cycles.",
       "over130": true,
       "vsDeal": null,
       "status": "paid",
       "account": "current",
       "sources": [
         "Finance: WF checking 8324, posted Dec 29, 2025, $333.40",
-        "Verizon email, Dec 13, 2025: device promotional credit applied, appears in 1\u20132 billing cycles"
+        "Verizon email, Dec 13, 2025: device promotional credit applied, appears in 1–2 billing cycles"
       ]
     }
   ],
@@ -827,7 +853,7 @@
       "paymentPosted": null,
       "method": "American Express (last 4 not in the email)",
       "credits": null,
-      "notes": "Paid a few days before the Auto Pay date. Payment method in the email started with \u201cAmerican\u201d (American Express).",
+      "notes": "Paid a few days before the Auto Pay date. Payment method in the email started with “American” (American Express).",
       "over130": true,
       "vsDeal": null,
       "status": "paid",
@@ -979,18 +1005,18 @@
     "December 2016: $276.04 was billed and due Dec 30, but no matching payment email was found. Auto Pay started with the January 2017 bill.",
     "March and April 2017: no bill or payment emails were found.",
     "September 2019 through January 2023: almost no bill emails. On Oct 13, 2019 the prior account was set to keep paper bills, so those months are not in Gmail. (A few 2022 emails about an expired card are not bills.)",
-    "April 2023 through November 2025: no bills or payments in Gmail, Outlook, or linked Finance accounts. The prior account\u2019s lines were disconnected in February 2023; the current account\u2019s first Finance payment is Dec 29, 2025.",
-    "December 2025 through May 2026: monthly Auto Pay payments are in Finance (and a May payment email), but bill-ready emails are missing. Paper-free billing was turned on and off several times in February\u2013May 2026, so some of those bills were probably mailed.",
+    "April 2023 through November 2025: no bills or payments in Gmail, Outlook, or linked Finance accounts. The prior account’s lines were disconnected in February 2023; the current account’s first Finance payment is Dec 29, 2025.",
+    "December 2025 through May 2026: monthly Auto Pay payments are in Finance (and a May payment email), but bill-ready emails are missing. Paper-free billing was turned on and off several times in February–May 2026, so some of those bills were probably mailed.",
     "August 2026: the bill email and Finance payment are both on file, but no Verizon payment-confirmation email was found.",
     "Personal Outlook and the sales Outlook archive had no extra bill history beyond what is already used. No Verizon charges showed up on other linked bank or card accounts besides WF 8324 and the Sep 29 Citi 0452 buyout."
   ],
   "notes": [
-    "Nov 3, 2026 deal: about $129/mo with a 12-month price lock, $10/line loyalty discount, reference 90901. Verizon was to call back in 7\u201310 days to confirm the discounts. The Nov 14 bill is $181.13, which is $52.13 above that $129 figure. Auto Pay for that bill is scheduled for Nov 26, 2026 and has not posted yet.",
+    "Nov 3, 2026 deal: about $129/mo with a 12-month price lock, $10/line loyalty discount, reference 90901. The Nov 14 bill was $181.13, $52.13 above that $129 figure, and was paid Nov 30, 2026. The Dec 13, 2026 final bill, issued after the lines were disconnected, was $2,383.65, $2,254.65 above $129; it was paid in full on Dec 13, 2026 with Mastercard ending 0452.",
     "The $130 ceiling is flagged on any month whose billed amount (or, if the bill is missing, the Auto Pay payment) is above $130. The vs-$129 column applies only from November 2026 on.",
     "June 2026 was covered by a credit; Verizon showed an $89.81 credit balance and no payment due. July then billed $98.27.",
-    "December 13, 2025: a device promotional credit was applied for the line ending 3151 and was supposed to appear in 1\u20132 billing cycles. On Sep 28, 2026 that kind of credit was removed on the line ending 3780 after a $866.58 device-payment buyout (Visa ending 8423; the same amount posted to Citi 0452 the next day).",
-    "All-time total paid includes: current-account Auto Pay from Dec 2025\u2013Oct 2026 ($1,960.62), the $866.58 buyout, and prior-account payments found in Gmail. It does not include the unpaid November 2026 bill or months with no payment record.",
-    "Average monthly is the current account only, December 2025 through October 2026, including June at $0. The $866.58 buyout is left out of that average.",
+    "December 13, 2025: a device promotional credit was applied for the line ending 3151 and was supposed to appear in 1–2 billing cycles. On Sep 28, 2026 that kind of credit was removed on the line ending 3780 after a $866.58 device-payment buyout (Visa ending 8423; the same amount posted to Citi 0452 the next day).",
+    "All-time total paid includes current-account payments from Dec 2025 through Nov 2026 ($2,141.75), the $866.58 device buyout, the $2,383.65 final bill paid Dec 13, 2026, and prior-account payments found in Gmail. Months with no payment record are not included.",
+    "Average monthly is the current account only, December 2025 through November 2026, including June at $0. The $866.58 buyout and the $2,383.65 December final bill are left out of that average.",
     "No full account numbers, PINs, or passwords are shown. Payment accounts are last 4 only.",
     "Nothing was sent to Verizon and no billing emails were changed while building this tracker."
   ]
